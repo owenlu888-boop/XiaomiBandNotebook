@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>小米手環筆記本</title>
+<title>小米手環筆記本 - 官方下載</title>
 <style>
   body {
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -42,26 +42,36 @@
   .btn-group {
     margin-top: 25px;
     display: flex;
-    gap: 12px;
-    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
   }
 
   .btn {
     display: inline-block;
-    padding: 12px 22px;
-    border-radius: 6px;
+    padding: 14px 26px;
+    border-radius: 8px;
     font-weight: bold;
+    font-size: 16px;
     text-decoration: none;
     transition: all 0.2s ease;
     text-align: center;
+    box-shadow: 0 2px 6px rgba(255, 105, 0, 0.25);
   }
 
-  .btn-secondary {
-    background-color: #6c757d;
+  .btn-primary {
+    background-color: #ff6900; /* 小米品牌橘色系，視覺更醒目 */
     color: #ffffff;
   }
-  .btn-secondary:hover {
-    background-color: #5a6268;
+  .btn-primary:hover {
+    background-color: #e55e00;
+    transform: translateY(-1px);
+  }
+
+  .file-info {
+    font-size: 13px;
+    color: #666;
+    margin: 0;
   }
 
   .mascot-right img {
@@ -109,7 +119,7 @@
       margin: 0 auto 20px;
     }
     .btn-group {
-      justify-content: center;
+      align-items: center;
     }
   }
 </style>
@@ -123,17 +133,16 @@
     <div class="content-left">
       <h1>小米手環筆記本</h1>
       <p>歡迎來到小米手環筆記本官方網站</p>
-      <p>記錄您的健康數據與生活習慣</p>
-      <p>這是一款協助管理健康資料的 Android App。</p>
+      <p>記錄您的健康數據與生活習慣，這是一款協助管理健康資料的 Android App。</p>
 
-      <!-- 按鈕區塊：僅保留下載按鈕 -->
+      <!-- 按鈕區塊：直接下載載點 -->
       <div class="btn-group">
-        <a href="https://github.com/owenlu888-boop/XiaomiBandNotebook/releases" 
-           target="_blank" 
-           rel="noopener noreferrer" 
-           class="btn btn-secondary">
-           📥 免費試用版下載
+        <a href="app-debug.pak" 
+           download="app-debug.pak" 
+           class="btn btn-primary">
+           📥 立即下載 App (app-debug.pak)
         </a>
+        <p class="file-info">適用平台：Android ｜ 檔案名稱：app-debug.pak</p>
       </div>
     </div>
 
